@@ -57,7 +57,7 @@
         <h2 id="flow">一次截图的全过程</h2>
       </div>
       <ol class="flow">
-        <li><span class="n" aria-hidden="true">1</span><h3>按快捷键</h3><p><kbd>⌃⇧4</kbd> 区域截图。Framelet 冻结屏幕，你看到的就是会截下的。</p></li>
+        <li><span class="n" aria-hidden="true">1</span><h3>按快捷键</h3><p><kbd>⌥⇧4</kbd> 区域截图。Framelet 冻结屏幕，你看到的就是会截下的。</p></li>
         <li><span class="n" aria-hidden="true">2</span><h3>框选</h3><p>放大镜显示像素坐标和色值，旁边实时显示尺寸。松开鼠标即确认，方向键可以微调；按空格改为截取窗口。</p></li>
         <li><span class="n" aria-hidden="true">3</span><h3>就地标注</h3><p>工具条出现在选区旁边。箭头 <kbd>A</kbd>、矩形 <kbd>R</kbd>、文字 <kbd>T</kbd>、编号 <kbd>N</kbd>、遮挡 <kbd>X</kbd>，每个工具一个字母。</p></li>
         <li><span class="n" aria-hidden="true">4</span><h3>复制并退出</h3><p>按 <kbd>↩</kbd> 或 <kbd>⌘C</kbd> 复制带标注的图片，<kbd>⌘S</kbd> 保存，<kbd>Esc</kbd> 退出。</p></li>
@@ -78,7 +78,7 @@
         </article>
         <article class="feature">
           <h3>识别文字</h3>
-          <p><kbd>⌃⇧O</kbd> 框选一块区域，文字和二维码内容直接进剪贴板。标注时也可以打开识别面板，改好文字再复制。用 macOS 的 Vision 在本机识别。</p>
+          <p><kbd>⌥⇧O</kbd> 框选一块区域，文字和二维码内容直接进剪贴板。标注时也可以打开识别面板，改好文字再复制。用 macOS 的 Vision 在本机识别。</p>
         </article>
         <article class="feature">
           <h3>贴图</h3>
@@ -86,7 +86,7 @@
         </article>
         <article class="feature">
           <h3>快速访问与历史</h3>
-          <p>截图可以先停在屏幕左下角（最多 5 张），直接拖进其他应用。<kbd>⌃⇧H</kbd> 打开历史：按天分组，可以搜索标题和图中的文字。</p>
+          <p>截图可以先停在屏幕左下角（最多 5 张），直接拖进其他应用。<kbd>⌥⇧H</kbd> 打开历史：按天分组，可以搜索标题和图中的文字。</p>
         </article>
         <article class="feature">
           <h3>遮挡与背景</h3>
@@ -102,7 +102,7 @@
       <div class="shots">
         <figure class="shot">
           <picture><source srcset="assets/history-zh-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/history-zh.png" width="2080" height="1440" loading="lazy" alt="历史窗口：按天分组的截图缩略图，右上角是搜索框，底部有重新标注、复制、在访达中显示和移到废纸篓。"></picture>
-          <figcaption><span class="readout">⌃⇧H</span>历史窗口</figcaption>
+          <figcaption><span class="readout">⌥⇧H</span>历史窗口</figcaption>
         </figure>
         <figure class="shot">
           <picture><source srcset="assets/ocr-zh-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/ocr-zh.png" width="1080" height="840" loading="lazy" alt="识别文字面板：识别出的三行文字可以直接修改，底部显示 39 个字符、3 行，以及「复制全部」按钮。"></picture>
@@ -120,13 +120,13 @@
         <p>都可以在 设置 › 快捷键 中修改，改完立即生效。全局快捷键不需要输入监控或辅助功能权限。</p>
       </div>
       <dl class="keys">
-        <div><dt>区域截图</dt><dd><kbd>⌃⇧4</kbd></dd></div>
-        <div><dt>全屏截图（鼠标所在屏）</dt><dd><kbd>⌃⇧3</kbd></dd></div>
-        <div><dt>窗口截图</dt><dd><kbd>⌃⇧W</kbd></dd></div>
-        <div><dt>重复选区</dt><dd><kbd>⌃⇧5</kbd></dd></div>
-        <div><dt>识别文字</dt><dd><kbd>⌃⇧O</kbd></dd></div>
-        <div><dt>显示或隐藏贴图</dt><dd><kbd>⌃⇧P</kbd></dd></div>
-        <div><dt>历史</dt><dd><kbd>⌃⇧H</kbd></dd></div>
+        <div><dt>区域截图</dt><dd><kbd>⌥⇧4</kbd></dd></div>
+        <div><dt>全屏截图（鼠标所在屏）</dt><dd><kbd>⌥⇧3</kbd></dd></div>
+        <div><dt>窗口截图</dt><dd><kbd>⌥⇧W</kbd></dd></div>
+        <div><dt>重复选区</dt><dd><kbd>⌥⇧5</kbd></dd></div>
+        <div><dt>识别文字</dt><dd><kbd>⌥⇧O</kbd></dd></div>
+        <div><dt>显示或隐藏贴图</dt><dd><kbd>⌥⇧P</kbd></dd></div>
+        <div><dt>历史</dt><dd><kbd>⌥⇧H</kbd></dd></div>
       </dl>
     </div>
   </section>
@@ -163,7 +163,7 @@
           <div><dt>分发</dt><dd>DMG，发布在 GitHub Releases</dd></div>
         </dl>
         <div>
-          <p>打开 DMG，把 Framelet 拖进「应用程序」。第一次打开时点「允许屏幕录制…」，在系统弹窗里允许——macOS 把截屏权限归在这一项里；窗口随即关闭，屏幕上提示「按 ⌃⇧4 截图」。之后 Framelet 只在菜单栏显示一个图标。</p>
+          <p>打开 DMG，把 Framelet 拖进「应用程序」。第一次打开时点「允许屏幕录制…」，在系统弹窗里允许——macOS 把截屏权限归在这一项里；窗口随即关闭，屏幕上提示「按 ⌥⇧4 截图」。之后 Framelet 只在菜单栏显示一个图标。</p>
           <div class="actions">
             <a class="btn primary" data-link="DMG_URL" href="https://github.com/robeshell/framelet-releases/releases/latest">下载 DMG</a>
             <a class="btn" data-link="RELEASES_URL" href="https://github.com/robeshell/framelet-releases/releases/latest">所有版本</a>
