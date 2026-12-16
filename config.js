@@ -23,7 +23,7 @@ window.FRAMELET_CONFIG = {
   SUPPORT_URL: "https://github.com/robeshell/framelet-releases/issues",
   // false until the first notarized DMG is published: download buttons read 即将发布 / Coming soon
   // and the release list is hidden. Set to true with the first release.
-  RELEASED: false,
+  RELEASED: true,
 };
 
 (function () {

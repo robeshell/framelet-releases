@@ -1,9 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Framelet</title>
     <link>https://robeshell.github.io/framelet-releases/</link>
     <description>Framelet updates</description>
     <language>zh-Hans</language>
+    <item>
+      <title>Framelet 1.0.0-beta.2</title>
+      <pubDate>Wed, 16 Dec 2026 02:05:05 GMT</pubDate>
+      <sparkle:version>158</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://robeshell.github.io/framelet-releases/changelog.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/robeshell/framelet-releases/releases/download/v1.0.0-beta.2/Framelet-1.0.0-beta.2.dmg" length="7354742" type="application/octet-stream" sparkle:edSignature="R6yKAGVnHATioPooLgwofuipVhkWjSdxuyEzah8GbDIuPjclQ3bci1TVDkiBurCjf/PF/2HuO798BQLKnIpuBA==" />
+    </item>
   </channel>
 </rss>
