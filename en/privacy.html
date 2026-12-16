@@ -62,7 +62,7 @@
         <thead><tr><th>What</th><th>Where</th></tr></thead>
         <tbody>
           <tr><td>Captures, editable annotation records, recognized text (for History search)</td><td><code>~/Library/Application Support/Framelet/Library</code></td></tr>
-          <tr><td>Screen recordings (experimental)</td><td><code>~/Library/Application Support/Framelet/Recordings</code></td></tr>
+          <tr><td>Screen recordings</td><td>Videos and GIFs go to the save location; the source videos that Edit uses are kept for 14 days in <code>~/Library/Application Support/Framelet/Recordings/Sources</code></td></tr>
           <tr><td>Crash and hang reports</td><td><code>~/Library/Application Support/Framelet/Diagnostics</code></td></tr>
           <tr><td>Auto-saved images (changeable in Settings)</td><td><code>~/Pictures/Framelet</code></td></tr>
           <tr><td>Settings</td><td>The app's macOS preferences</td></tr>
@@ -88,9 +88,8 @@
         <thead><tr><th>Permission</th><th>When it is used</th></tr></thead>
         <tbody>
           <tr><td>Screen &amp; System Audio Recording</td><td>Required for capturing. Screen contents are read only when you press a capture shortcut or start a capture. Framelet checks at launch, on the welcome screen and in Settings whether the permission is still granted; the check itself doesn't read the screen.</td></tr>
-          <tr><td>Microphone</td><td>Requested and used only if you turn on the microphone for experimental screen recording.</td></tr>
-          <tr><td>Accessibility</td><td>Used only for “Scroll Automatically” in experimental Scrolling Capture, and requested only when you click it. Without it you can still scroll by hand and capture frames.</td></tr>
-          <tr><td>Input Monitoring</td><td>Used only for the click and shortcut overlays in experimental screen recording. The shortcut overlay records only combinations with <kbd>⌘</kbd> / <kbd>⌃</kbd> / <kbd>⌥</kbd> and function keys, never ordinary typing.</td></tr>
+          <tr><td>Microphone</td><td>Requested and used only if you turn on the microphone for screen recording.</td></tr>
+          <tr><td>Input Monitoring</td><td>Used only for the click and shortcut hints in screen recording, and needed only after you switch them on in Settings › Capture › Recording. The shortcut overlay records only combinations with <kbd>⌘</kbd> / <kbd>⌃</kbd> / <kbd>⌥</kbd> and function keys, never ordinary typing.</td></tr>
         </tbody>
       </table>
     </div>

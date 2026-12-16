@@ -62,7 +62,7 @@
         <thead><tr><th>内容</th><th>位置</th></tr></thead>
         <tbody>
           <tr><td>截图、可编辑的标注记录、识别出的文字（用于历史搜索）</td><td><code>~/Library/Application Support/Framelet/Library</code></td></tr>
-          <tr><td>录屏（实验性）</td><td><code>~/Library/Application Support/Framelet/Recordings</code></td></tr>
+          <tr><td>录屏</td><td>视频和 GIF 在保存位置；供「编辑」使用的原始视频在 <code>~/Library/Application Support/Framelet/Recordings/Sources</code>，保留 14 天</td></tr>
           <tr><td>崩溃和卡顿报告</td><td><code>~/Library/Application Support/Framelet/Diagnostics</code></td></tr>
           <tr><td>自动保存的图片（可在设置中修改）</td><td><code>~/Pictures/Framelet</code></td></tr>
           <tr><td>设置</td><td>macOS 的应用偏好设置</td></tr>
@@ -88,9 +88,8 @@
         <thead><tr><th>权限</th><th>何时使用</th></tr></thead>
         <tbody>
           <tr><td>屏幕与系统音频录制</td><td>截图必需。只在你按下截图快捷键或开始一次截图时读取屏幕内容。Framelet 会在启动、欢迎页和设置中检查这项权限是否仍然有效，检查本身不读取屏幕。</td></tr>
-          <tr><td>麦克风</td><td>只在你为实验性录屏打开麦克风时请求和使用。</td></tr>
-          <tr><td>辅助功能</td><td>只用于实验性滚动长截图的「自动滚动」，在你点它时才请求；不授权也可以手动滚动并截帧。</td></tr>
-          <tr><td>输入监控</td><td>只用于实验性录屏的点击提示和快捷键提示。快捷键提示只记录含 <kbd>⌘</kbd> / <kbd>⌃</kbd> / <kbd>⌥</kbd> 的组合与功能键，不记录普通输入。</td></tr>
+          <tr><td>麦克风</td><td>只在你为录屏打开麦克风时请求和使用。</td></tr>
+          <tr><td>输入监控</td><td>只用于录屏的点击提示和快捷键提示，在「设置 › 截图 › 录屏」里打开后才需要。快捷键提示只记录含 <kbd>⌘</kbd> / <kbd>⌃</kbd> / <kbd>⌥</kbd> 的组合与功能键，不记录普通输入。</td></tr>
         </tbody>
       </table>
     </div>

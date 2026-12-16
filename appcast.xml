@@ -6,6 +6,15 @@
     <description>Framelet updates</description>
     <language>zh-Hans</language>
     <item>
+      <title>Framelet 1.0.0-beta.7</title>
+      <pubDate>Wed, 16 Dec 2026 11:39:09 GMT</pubDate>
+      <sparkle:version>198</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://robeshell.github.io/framelet-releases/changelog.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/robeshell/framelet-releases/releases/download/v1.0.0-beta.7/Framelet-1.0.0-beta.7.dmg" length="7666674" type="application/octet-stream" sparkle:edSignature="igzx4BWVk703J9v+Q+PCt6BTu1UCOEAh3uJezV4rI9wypXw/Mv8Qp5k8meuIDlGY/1sM53dGNYUOxqfQMmgXBQ==" />
+    </item>
+    <item>
       <title>Framelet 1.0.0-beta.6</title>
       <pubDate>Wed, 16 Dec 2026 08:53:17 GMT</pubDate>
       <sparkle:version>190</sparkle:version>
